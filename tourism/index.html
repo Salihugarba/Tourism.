@@ -1,1 +1,224 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Interactive Tourist Guide Website of Nigeria | Home</title>
+  <meta name="description" content="Explore the beauty, culture and tourist attractions of Nigeria with our interactive tourist guide.">
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
 
+  <!-- ===================== HEADER ===================== -->
+  <header class="site-header">
+    <nav class="navbar">
+      <a href="index.html" class="brand">
+        <img src="c:\Users\HP\Desktop\ChatGPT Image Aug 3, 2026, 12_46_57 PM.png" alt="Interactive Tourist Guide Website of Nigeria Logo">
+        <span class="brand-text">
+          <span class="brand-main">Tourist Guide</span>
+          <span class="brand-sub">of Nigeria</span>
+        </span>
+      </a>
+
+      <input type="checkbox" id="nav-toggle" class="nav-toggle">
+      <label for="nav-toggle" class="nav-toggle-label">
+        <span></span><span></span><span></span>
+      </label>
+
+      <ul class="nav-menu">
+        <li><a href="index.html" class="active">Home</a></li>
+        <li><a href="attractions.html">Attractions</a></li>
+        <li><a href="gallery.html">Gallery</a></li>
+        <li><a href="contact.html">Contact</a></li>
+      </ul>
+    </nav>
+  </header>
+
+  <!-- ===================== HERO ===================== -->
+  <section class="hero">
+    <div class="hero-content">
+       <img src="c:\Users\HP\Desktop\ChatGPT Image Aug 3, 2026, 01_19_00 PM.png" alt="Hero">
+      <span class="eyebrow">Nigeria Tourism</span>
+      <a href="attractions.html" class="btn">Discover Nigeria</a>
+    </div>
+  </section>
+
+  <!-- ===================== ABOUT TOURISM ===================== -->
+  <section class="section-padding">
+    <div class="container about-grid">
+      <div class="about-image">
+        <img src="https://images.unsplash.com/photo-1577948000111-9c970dfe3743?w=800&q=80" alt="Nigerian landscape and culture">
+      </div>
+      <div class="about-text">
+        <h2>About Tourism in Nigeria</h2>
+        <p>
+          Nigeria, fondly known as the Giant of Africa, is a land of extraordinary contrasts and
+          breathtaking diversity. From the towering monolith of Zuma Rock in the north to the sun-drenched
+          shores of Port Harcourt in the south, the country offers travelers an unforgettable blend of
+          natural wonders, rich history and vibrant culture.
+        </p>
+        <p>
+          With over 250 ethnic groups, Nigeria's tourism landscape is as culturally rich as it is
+          geographically diverse. Visitors can explore ancient museums that preserve centuries of Hausa
+          heritage, walk among the treetops on Africa's longest canopy walkway, wander through gothic
+          castles built in the hills of Kaduna, or relax on golden beaches along the Atlantic coast.
+        </p>
+        <p>
+          Whether you are drawn to wildlife safaris, cultural festivals, historic architecture or
+          scenic natural landmarks, Nigeria welcomes every traveler with warmth, color and unforgettable
+          adventure.
+        </p>
+
+        <div class="stat-row">
+          <div class="stat-box">
+            <strong>36+</strong>
+            <span>States to Explore</span>
+          </div>
+          <div class="stat-box">
+            <strong>250+</strong>
+            <span>Ethnic Groups</span>
+          </div>
+          <div class="stat-box">
+            <strong>5</strong>
+            <span>Featured Destinations</span>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ===================== INTERACTIVE MAP ===================== -->
+  <section class="section-padding map-section">
+    <div class="container">
+      <h2 class="section-title">Interactive Map of Nigeria</h2>
+      <p class="section-subtitle">Click on a hotspot to jump straight to that region's tourist attraction.</p>
+
+      <div class="map-wrapper">
+        <img src="c:\Users\HP\Desktop\ChatGPT Image Aug 3, 2026, 02_06_44 PM.png" alt="Map of Nigeria showing tourist regions">
+
+        <a href="attractions.html#kano" class="hotspot hs-kano" aria-label="Kano"><span>Kano</span></a>
+        <a href="attractions.html#lagos" class="hotspot hs-lagos" aria-label="Lagos"><span>Lagos</span></a>
+        <a href="attractions.html#abuja" class="hotspot hs-abuja" aria-label="Abuja"><span>Abuja</span></a>
+        <a href="attractions.html#kaduna" class="hotspot hs-kaduna" aria-label="Kaduna"><span>Kaduna</span></a>
+        <a href="attractions.html#rivers" class="hotspot hs-rivers" aria-label="Rivers"><span>Rivers</span></a>
+      </div>
+
+      <div class="map-legend">
+        <a href="attractions.html#kano">📍 Kano — Gidan Makama Museum</a>
+        <a href="attractions.html#lagos">📍 Lagos — Lekki Conservation Centre</a>
+        <a href="attractions.html#abuja">📍 Abuja — Zuma Rock</a>
+        <a href="attractions.html#kaduna">📍 Kaduna — Kajuru Castle</a>
+        <a href="attractions.html#rivers">📍 Rivers — Port Harcourt Tourist Beach</a>
+      </div>
+    </div>
+  </section>
+
+  <!-- ===================== FEATURED ATTRACTIONS ===================== -->
+  <section class="section-padding" style="background-color:#eef7f0;">
+    <div class="container">
+      <h2 class="section-title">Featured Attractions</h2>
+      <p class="section-subtitle">A handpicked selection of Nigeria's most iconic tourist destinations.</p>
+
+      <div class="card-grid">
+        <div class="card">
+          <img src="c:\Users\HP\Desktop\gidan makama.JPG" alt="Gidan Makama Museum Kano">
+          <div class="card-body">
+            <span class="location-tag">Kano</span>
+            <h3>Gidan Makama Museum</h3>
+            <p>A historic palace-turned-museum showcasing centuries of Hausa culture and architecture.</p>
+            <a href="attractions.html#kano" class="card-link">Learn More →</a>
+          </div>
+        </div>
+
+        <div class="card">
+          <img src="https://images.unsplash.com/photo-1516426122078-c23e76319801?w=600&q=80" alt="Lekki Conservation Centre">
+          <div class="card-body">
+            <span class="location-tag">Lagos</span>
+            <h3>Lekki Conservation Centre</h3>
+            <p>Home to Africa's longest canopy walkway, surrounded by lush wetland forest.</p>
+            <a href="attractions.html#lagos" class="card-link">Learn More →</a>
+          </div>
+        </div>
+
+        <div class="card">
+          <img src="https://images.unsplash.com/photo-1533105079780-92b9be482077?w=600&q=80" alt="Zuma Rock Abuja">
+          <div class="card-body">
+            <span class="location-tag">Abuja</span>
+            <h3>Zuma Rock</h3>
+            <p>A striking 725-metre monolith often called the Gateway to Abuja.</p>
+            <a href="attractions.html#abuja" class="card-link">Learn More →</a>
+          </div>
+        </div>
+
+        <div class="card">
+          <img src="https://images.unsplash.com/photo-1487730116645-74489c95b41b?w=600&q=80" alt="Kajuru Castle Kaduna">
+          <div class="card-body">
+            <span class="location-tag">Kaduna</span>
+            <h3>Kajuru Castle</h3>
+            <p>A medieval-style castle nestled in the hills, offering a unique retreat experience.</p>
+            <a href="attractions.html#kaduna" class="card-link">Learn More →</a>
+          </div>
+        </div>
+
+        <div class="card">
+          <img src="https://images.unsplash.com/photo-1519046904884-53103b34b206?w=600&q=80" alt="Port Harcourt Tourist Beach">
+          <div class="card-body">
+            <span class="location-tag">Rivers</span>
+            <h3>Port Harcourt Tourist Beach</h3>
+            <p>A lively coastal escape with recreational facilities along the riverbank.</p>
+            <a href="attractions.html#rivers" class="card-link">Learn More →</a>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ===================== FOOTER ===================== -->
+  <footer class="site-footer">
+    <div class="container footer-grid">
+      <div class="footer-col">
+        <div class="footer-brand">
+          <img src="c:\Users\HP\Desktop\ChatGPT Image Aug 3, 2026, 02_46_01 PM.png" alt="Site logo">
+          <span>Tourist Guide of Nigeria</span>
+        </div>
+        <p>Your trusted interactive companion for exploring the culture, landscapes and hidden gems of Nigeria.</p>
+      </div>
+
+      <div class="footer-col">
+        <h4>Quick Links</h4>
+        <ul>
+          <li><a href="index.html">Home</a></li>
+          <li><a href="attractions.html">Attractions</a></li>
+          <li><a href="gallery.html">Gallery</a></li>
+          <li><a href="contact.html">Contact</a></li>
+        </ul>
+      </div>
+
+      <div class="footer-col">
+        <h4>Top Destinations</h4>
+        <ul>
+          <li><a href="attractions.html#abuja">Zuma Rock</a></li>
+          <li><a href="attractions.html#lagos">Lekki Conservation Centre</a></li>
+          <li><a href="attractions.html#kaduna">Kajuru Castle</a></li>
+          <li><a href="attractions.html#rivers">Port Harcourt Beach</a></li>
+        </ul>
+      </div>
+
+      <div class="footer-col">
+        <h4>Follow Us</h4>
+        <div class="social-icons">
+          <a href="#" aria-label="Facebook">FB</a>
+          <a href="#" aria-label="Instagram">IG</a>
+          <a href="#" aria-label="Twitter">TW</a>
+          <a href="#" aria-label="YouTube">YT</a>
+        </div>
+      </div>
+    </div>
+
+    <div class="footer-bottom">
+      &copy; 2026 Interactive Tourist Guide Website of Nigeria. All Rights Reserved.
+    </div>
+  </footer>
+
+</body>
+</html>
